@@ -1,4 +1,4 @@
-# Linux Host ML Anomaly Detector
+# ML-Powered Linux Anomaly Detector
 
 This tool watches `/var/log/auth.log` and `/var/log/syslog` in real time using `watchdog`, tracking SSH login attempts, `sudo` commands, user creation, and service changes. Every 60 seconds, it combines those log counts with `psutil` snapshots of listening ports, established connections, total process count, and peak per-process CPU (`cpu_max`) and memory (`mem_max`) usage into a 14-feature vector.
 
