@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+data/*.parquet
+data/*.db
+data/*.sqlite*
+models/*.joblib
+models/*.pkl
+.DS_Store
+.vscode/
+.idea/

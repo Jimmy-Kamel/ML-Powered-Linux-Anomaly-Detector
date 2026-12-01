@@ -1,0 +1,7 @@
+psutil
+watchdog
+pandas
+pyarrow
+scikit-learn
+joblib
+flask
